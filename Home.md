@@ -1,0 +1,19 @@
+Welcome to the webapps wiki!
+
+For å kjøre mot database, så bruker vi dette (alt står i application.properties-filen):
+
+* brukernavn: 22_appweb29
+* passord: WXBkreav
+
+For å kjøre et database-kall, kjør dette i terminalen:
+
+`echo 'SELECT * FROM user;' | mysql -h mysql -u 22_appweb29 -p -D 22_appweb29a`
+
+
+Brukere: 
+
+username : password
+
+emilie@emilie.no : eilie
+
+venn@venn.no : venn
